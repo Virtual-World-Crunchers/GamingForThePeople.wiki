@@ -1,0 +1,1 @@
+Throughout the project, a number of interviews were conducted to clarify the issues to do with toxicity in online gaming. 
