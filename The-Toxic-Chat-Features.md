@@ -1,4 +1,11 @@
+The toxic chat features are key elements resulting from the development of the Gaming for the People Project. It is to demonstrate the typical scenario of the kind of online chat that solo players experience when playing on online team-based multiplayer games and how our project attempts to mitigate the toxicity for both the victims and offenders. Whilst the main focus is on the victims, our research did suggest that some people may not be aware that they are being toxic or had no intention of being offensive unless they have been triggered to do so. Thus, when implementing the features to mitigate toxicity, it is also to help teach the offenders to recognize their actions and behaviour as well as helping protect the solo players.
 
 ## The Toxic Message Triggers
+Using the Shooter Game, the prototype uses bots that the user will play with in a match. Whenever a bot or the player is killed during the match, a sudo-random toxic message chosen from a list of messages will appear in the chat. These messages are intended to be offensive and triggering for players. People who will use the prototype will be notified of this before they participate in using the prototype and are free to discontinue using the prototype if they wish.   
 
 ## Mitigating the Toxic Messages
+### Toxic Filter Option
+
+
+### Slow Chat Feature
+The Slow Chat Feature aims to discourage spamming of abusive messages to users. In our research, the spamming messages have been a common occurrence in toxic behaviour. What the slow chat feature does is that when it is enabled, a timer begins after the player sends a message. Once the timer begins, the ability to send another message will be disabled. The ability to send the next message will be re-enabled once the timer is finished. By using this timer, it gives users the chance to calm down and rethink what they are going to send. Hence, this aims to reduce the occurrence of abusive comments, whether in anger or not, and hence give solo players the chance to focus more on the gameplay.
