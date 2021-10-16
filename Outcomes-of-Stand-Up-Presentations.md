@@ -9,4 +9,15 @@ During our week 8 stand up, a majority of our work conducted focused on gatherin
 * Ideation of potential prototype ideas
 * Plans of additional work to be completed
 
-From these topics, we received feedback 
+From these topics, we received questions about our project to understand further the reasoning behind our work conducted thus far. These questions involved the process of how the system would operate and addressing different types of users interacting with the system. These questions helped our team narrow our scope of our project, going from looking at the general audience within online multiplaye games to specifically players who play online multiplayer games alone. This allowed for our design to improve of social aspects of the online gaming community for individuals to improve the behaviour of others within the community.
+
+## Week 10 Stand Up
+
+During our week 10 stand up, we presented information on the current version of our prototype and addressed the processes we used to test our prototype. The following topics were presented during the Week 10 Stand Up:
+
+* Summary of what was done over the past two weeks
+* The features of the current prototype
+* What aspects were tested of the prototype
+* What was to be completed before the deadline
+
+From the presentation, we were again asked about more of the technical approach to the prototype and what the results found from our current set of testing.
