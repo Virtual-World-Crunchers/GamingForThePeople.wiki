@@ -4,6 +4,8 @@ Read [here](https://docs.github.com/en/repositories/working-with-files/managing-
 
 When uploading and downloading the project files, you may get an error like "Filename too long". You can fix this error by entering this command in the command line in the folder you're saving the project to in Git bash (or something similar with git installed): 
 
+```shell
 $ git config --global core.longpaths true
+```
 
 Also, to prevent further errors with committing the files, please ensure the editor is closed before you commit until the repository can be configured to exclude certain folders and files.
