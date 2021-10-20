@@ -1,0 +1,1 @@
+In future iterations of this prototype, the goal would be allowing this system to operate within existing competitive multiplayer games such as Dota 2, Counter Strike and Rainbow Six Siege. 
