@@ -1,1 +1,3 @@
-In future iterations of this prototype, the goal would be allowing this system to operate within existing competitive multiplayer games such as Dota 2, Counter Strike and Rainbow Six Siege. 
+If the prototype is to be continued further from the current version of the conceptual solution, the prospect would be to add additional features to help other aspects of the prototype. This includes the future expansion of allowing this system to be used with premade groups of players and give users the customisation to modify the chat coming from each member of their party. This would allow the audience of the prototype to expand to players who also enjoy playing with their friends, but do not wish to see toxic behaviour within their games.
+
+As well as this, 
