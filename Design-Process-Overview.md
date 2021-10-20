@@ -16,6 +16,8 @@ Toxic behaviour and malicious players can cause immense damage to other player's
 # Design Process
 - how did you tackle this problem? Use images and extended captions to explain the design process and how your ideas evolved. Mention any limitations and relevant theory.
 - Research
+The initial research of our project looked at the existing issues that were identified within gaming communities. This included looking at articles that discussed the toxic natures that have been built into certain communities, like League of Legends, and how people within these communities attack others through a multitude of negative behaviours.
+
 - Interviews
 - Conceptual Ideas
 - Reviewing Existing Systems and Their Shortcomings
