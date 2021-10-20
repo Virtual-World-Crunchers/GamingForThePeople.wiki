@@ -3,6 +3,10 @@ Here you can find a link to our poster, video and brochure about the concept:
 
 Conference Poster - https://drive.google.com/file/d/10dgT-SOAE3h7BMJ3pkVGOI5l1K2nrVnE/view?usp=sharing
 
+Brochure - https://drive.google.com/file/d/1Klk_HQ4eWvCPdKH1EgYAaDieLCa5XSKU/view?usp=sharing
+
+Video - 
+
 # Prototype Link
 Please click link to access our proof of concept through the Unreal Engine:
 --link—
