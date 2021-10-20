@@ -15,14 +15,17 @@ Toxic behaviour and malicious players can cause immense damage to other player's
 
 # Design Process
 - how did you tackle this problem? Use images and extended captions to explain the design process and how your ideas evolved. Mention any limitations and relevant theory.
-- Research: 
-The initial research of our project looked at the existing issues that were identified within gaming communities. This included looking at articles that discussed the toxic natures that have been built into certain communities, like League of Legends, and how people within these communities attack others through a multitude of negative behaviours.
+- Research & Exisiting Solutions: 
+The initial research of our project looked at the existing issues that were identified within gaming communities. This included looking at articles that discussed the toxic natures that have been built into certain communities, like League of Legends, how people within these communities attack others through a multitude of negative behaviours and what current systems have been put into place to combat this issue. This initial research allowed our team to identify key issues, develop a series of questions for interviews to investigate deeper into the reasoning behind these actions and how much these behaviours affect other community members that dislike them.
 
-- Interviews
+- Interviews:
+The interviews conducted after our initial research allowed our team to gain further insights into users' view of what problems are still existent in online gaming communities. More specifically, we asked users questions about their experiences as solo players in multiplayer games and when playing with friends/guild members in multiplayer games and where toxic behaviour occurred the most. These interviews identified that there were more negative experiences aligned with players that play multiplayer games alone than with friends or guild members. As well as this, the users helped identify that the chat systems were the most common instance of toxic behaviours being performed and was the area that typically ruined a player's experience of a game they enjoy to play. This provided our team with a target area for our conceptual ideas.
+
 - Conceptual Ideas
-- Reviewing Existing Systems and Their Shortcomings
--Mood Board
-- Design Requirements
+- Mood Board
+- Design Requirements: From our information gathered, we were able to identify a set of requirements that our prototype would need to achieve to be successful in resolving the issues identified through our research. This includes the following functional requirements and user interface requirements:
+-- Functional Requirements:
+
 - Questionnaire and SUS for First lot of testing
 - Testing Plan
 
