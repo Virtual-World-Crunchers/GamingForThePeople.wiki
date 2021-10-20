@@ -14,7 +14,7 @@ https://github.com/Virtual-World-Crunchers/GamingForThePeople
 
 Instructions on how to run the prototype:
 
-
+https://github.com/Virtual-World-Crunchers/GamingForThePeople/blob/main/README.md
 
 
 # Summary
