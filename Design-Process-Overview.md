@@ -1,5 +1,6 @@
 # Promotional Material
 Here you can find a link to our poster, video and brochure about the concept:
+
 Conference Poster - https://drive.google.com/file/d/10dgT-SOAE3h7BMJ3pkVGOI5l1K2nrVnE/view?usp=sharing
 
 # Prototype Link
