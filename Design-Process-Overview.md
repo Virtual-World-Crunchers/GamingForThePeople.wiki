@@ -28,9 +28,15 @@ Toxic behaviour and malicious players can cause immense damage to other player's
 # Project Allocation
 - who did what?
 Riley - 
+
 Alison - 
+
 Emily - 
+
 Abraham -
+
 Jiarui - 
+
 Ethan - 
+
 
