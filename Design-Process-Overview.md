@@ -27,9 +27,10 @@ Toxic behaviour and malicious players can cause immense damage to other player's
 
 # Project Allocation
 - who did what?
-Riley - 
 
-Alison - 
+Riley - Responsible for setting up testing sessions, conducting research, creation of poster promotional material and consistent updating of the GitHub wiki.
+
+Alison -
 
 Emily - 
 
