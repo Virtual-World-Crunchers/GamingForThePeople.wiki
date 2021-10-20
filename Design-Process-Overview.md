@@ -1,5 +1,6 @@
 # Promotional Material
 - links to poster, video and brochures
+Conference Poster - https://drive.google.com/file/d/10dgT-SOAE3h7BMJ3pkVGOI5l1K2nrVnE/view?usp=sharing
 
 # Prototype Link
 -link to prototype
