@@ -10,7 +10,11 @@ Video - https://www.youtube.com/watch?v=-Yb7FOatvS4
 # Prototype Link
 Please click link to access our proof of concept through the Unreal Engine:
 
---link—
+https://github.com/Virtual-World-Crunchers/GamingForThePeople
+
+Instructions on how to run the prototype:
+
+
 
 
 # Summary
