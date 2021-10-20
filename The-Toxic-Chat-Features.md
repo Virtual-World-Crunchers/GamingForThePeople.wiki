@@ -4,7 +4,7 @@ The toxic chat features are key elements resulting from the development of the G
 Using the Shooter Game, the prototype uses bots that the user will play with in a match. Whenever a bot or the player is killed during the match, a sudo-random toxic message chosen from a list of messages will appear in the chat. These messages are intended to be offensive and triggering for players. People who will use the prototype will be notified of this before they participate in using the prototype and are free to discontinue using the prototype if they wish.   
 
 ## Mitigating the Toxic Messages
-### Toxic Filter Option
+### Toxic Behaviour Notification
 
 
 ### Slow Chat Feature
