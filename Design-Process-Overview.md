@@ -37,13 +37,15 @@ These two ideas are both viable in our domain space due to their addressing the 
 ## Mood Board
 Based on the research conducted, a mood board was created to summarise the research findings explained from left to right:
 
-1.	Figure 1 (digital ethnography): a snapshot of a user’s perspective posted on Reddit, about toxicity within games. This is a common consensus shared by a number of gamers that the problem related to profanity within games isn’t the issue while the persistent presence of unsolicited critique is. ![Mood Board](https://i.imgur.com/CJVNsbi.jpg)
+1.	Figure 1 (digital ethnography): a snapshot of a user’s perspective posted on Reddit, about toxicity within games. This is a common consensus shared by a number of gamers that the problem related to profanity within games isn’t the issue while the persistent presence of unsolicited critique is. 
 2.	Figure 2 (existing systems): Figure 2 is a screenshot of existing methods that are used in, popular MOBA, Dota 2 to discourage toxicity through the prompts/tips that are presented to users while the game is paused.
 3.	Figure 3 (existing systems): Chat rules that users have to acknowledge on streaming platform Twitch before being able to start chatting.
 4.	Figure 4 (problem that currently exists): An example of toxicity that exists and supports the argument that it isn’t necessary for profanity to exist for it to be toxic.
 5.	Figure 5 (example of a current method of managing toxicity): Chat is censored when restricted words are used.
 6.	Figure 6 (digital ethnography): Viewpoint of an avid gamer on how toxicity within the community has discouraged them from continuing to play.
 7.	Figure 7 (existing system): The use of slow mode is used to moderate chat typically in situations where there is a high volume of viewers to allow for the host to communicate to all the viewers.
+
+![Mood Board](https://i.imgur.com/CJVNsbi.jpg)
 
 ## Design Requirements
 From our information gathered, we were able to identify a set of requirements that our prototype would need to achieve to be successful in resolving the issues identified through our research. This includes the following functional requirements and user interface requirements. The functional requirements are:
