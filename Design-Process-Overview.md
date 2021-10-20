@@ -5,7 +5,7 @@ Conference Poster - https://drive.google.com/file/d/10dgT-SOAE3h7BMJ3pkVGOI5l1K2
 
 Brochure - https://drive.google.com/file/d/1Klk_HQ4eWvCPdKH1EgYAaDieLCa5XSKU/view?usp=sharing
 
-Video - 
+Video - https://www.youtube.com/watch?v=-Yb7FOatvS4
 
 # Prototype Link
 Please click link to access our proof of concept through the Unreal Engine:
