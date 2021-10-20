@@ -9,8 +9,9 @@ Video -
 
 # Prototype Link
 Please click link to access our proof of concept through the Unreal Engine:
+
 --link—
-To access this link, you may need the following login credentials (or do we? – someone let me know if we actually need login credentials)
+
 
 # Summary
 Every day, millions of individuals log in online to connect with friends and strangers around the world to play the games they enjoy. Multiplayer experiences and building a community within a game have become important parts of the industry, but what happens if the experience turns bad? 
