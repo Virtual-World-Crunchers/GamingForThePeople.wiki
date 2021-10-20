@@ -20,4 +20,4 @@ During our week 10 stand up, we presented information on the current version of 
 * What aspects were tested of the prototype
 * What was to be completed before the deadline
 
-From the presentation, we were again asked about more of the technical approach to the prototype and what the results found from our current set of testing.
+From the presentation, we were again asked about more of the technical approach to the prototype and what the results found from our current set of testing. It also allowed our users to understand how it would work and what specifc scenarios this prototype would be engaged with to improve on social and mobile aspects of the online gaming community. The feedback we got relating to these answers gave our team options to consider when working on additional prototypes in the near future, such as adjusting the chat system to allow the user to select friendly players through the slow chat mode to say what they want without affecting the game group dynamic. 
