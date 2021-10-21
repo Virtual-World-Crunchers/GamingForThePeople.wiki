@@ -9,4 +9,7 @@ Lacuna v1 is a project that is attempting to address toxicity in competitive onl
 ## Conference Poster
 ![](https://raw.githubusercontent.com/Virtual-World-Crunchers/GamingForThePeople/main/VWC-Project/Prototype1/Lacuna%20V1%20Conference%20Poster.jpg)
 
-Click here to find out more 
+## [Brochure](https://drive.google.com/file/d/1Klk_HQ4eWvCPdKH1EgYAaDieLCa5XSKU/view?usp=sharing)
+
+
+[Click here to get started!](https://github.com/Virtual-World-Crunchers/GamingForThePeople/blob/main/README.md)
