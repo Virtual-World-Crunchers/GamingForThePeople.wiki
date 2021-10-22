@@ -60,7 +60,7 @@ In the initial conceptualisation of the project, a lot of effort went into ident
 * Economics - gathering resources and resource management
 * Doesn’t really say much about the experiment though. It needs more data to see if these game mechanics have a significant impact on gaming experience.
 
-**8. Neto, J. A. M., Yokoyama, K. M., & Becker, K. (2017). Studying toxic behavior influence and player chat in an online video game. Proceedings of the International Conference on Web Intelligence, 26-33. https://dl.acm.org/doi/10.1145/3106426.3106452 **
+**8. Neto, J. A. M., Yokoyama, K. M., & Becker, K. (2017). Studying toxic behavior influence and player chat in an online video game. Proceedings of the International Conference on Web Intelligence, 26-33. https://dl.acm.org/doi/10.1145/3106426.3106452**
 * Observes the natures of players across millions of games in League of Legends
 * Found significant differences in player performance based on the topics talked about in game.
 * As more negative and argument/complaint topics were spoken within game, player performance on an ally or enemy would significantly degrade compared to the offending in each game on average
