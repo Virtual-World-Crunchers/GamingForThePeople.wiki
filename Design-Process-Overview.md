@@ -56,7 +56,7 @@ In summary:
 * The system needs to notify both perpetrators and victims.
 
 ## Wireframes
-
+![](https://raw.githubusercontent.com/Virtual-World-Crunchers/GamingForThePeople/main/VWC-Project/Prototype1/Prototype.jpg)
 ## Testing of First Prototype
 We found a gaming asset online that helped us simulate an online shooting game that can be used to test our slow chat mode and toxic chat notifications. Please click on this link to be taken to the Testing Page which discusses the Testing Plan, Results, Questionnaire and SUS evaluations.
 
