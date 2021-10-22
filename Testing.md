@@ -1,4 +1,4 @@
-## Testing Plan
+## Testing Agenda
 ### Hypothesis:
 The new chat function discourages unwelcome behaviour from toxic players.
 * We want to test the experience of the prototype by focusing on the perception of the slow chat function within our game.
