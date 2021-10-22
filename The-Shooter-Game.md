@@ -1,6 +1,8 @@
 The Shooter game is a premade FPS game made with Unreal Engine set in a futuristic fictional world. This example project is free to use. You can get the asset from the Unreal Engine Marketplace [here](https://www.unrealengine.com/marketplace/en-US/item/fea72c38b29841e592f9ed2007a9d756?sessionInvalidated=true).
 
 ## How to Play
+![Shooter Game Main Menu](https://github.com/Virtual-World-Crunchers/GamingForThePeople/blob/main/VWC-Project/Prototype1/MainMenu.png)
+
 ### Setup Match With Bots
 1. In the main menu, select 'Host'
 2. Go down to where it says 'Number of Bots' and select the number of bots you wish to play with/against
@@ -25,12 +27,3 @@ The Shooter game is a premade FPS game made with Unreal Engine set in a futurist
 ### Toxic Chat Features
 * 'Alt+1' - toggle Slow Chat
 * 'Alt+2' - toggle Filter Chat (Not Implemented)
-
-## Screenshots
-![Screenshot of Empty Chatbox](file:///C:/Users/truth/OneDrive/Pictures/DECO3500%20Project/Empty%20ChatBox.png)
-
-![Input in Chatbox input window](file:///C:/Users/truth/OneDrive/Pictures/DECO3500%20Project/Input%20(2).png)
-
-![Screenshot of Chatbox after input is entered](file:///C:/Users/truth/OneDrive/Pictures/DECO3500%20Project/AfterInput.png)
-
-![Kill messages shown on screen when a player or bot is killed.](file:///C:/Users/truth/OneDrive/Pictures/DECO3500%20Project/KillMessages%20(2).png)
