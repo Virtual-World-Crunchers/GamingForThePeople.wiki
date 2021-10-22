@@ -23,3 +23,16 @@ Any reference to GetWorld() was also replaced by the world variable in the class
 ![Slow Chat timer triggered by user](https://github.com/Virtual-World-Crunchers/GamingForThePeople/blob/main/VWC-Project/Prototype1/SlowChatTimer.png)
 
 One problem that was noticed in the chat interface was that sometimes the user will be unable to use keyboard input. Unfortunately, given the complexity of the code already in the game, it could not be yet determined what action causes this behaviour occurs nor where in the code that triggers the behaviour. However, in future development this will be investigated more thoroughly to determine a solution to the problem.
+
+## Toxicity Notification
+
+To complement the slow chat system, a notification system about the specific players engaging in toxic behaviour was also implemented. As for now, only the notification part is fully complete, other aspects such as muting specific players are taken into consideration for future improvements of this prototype.
+
+The toxic notification feature is made using both blueprints and C++ code. Initially, the main game HUD code was already present in the sample project used, which meant that a new C++ class was only needed for the notification widget. Then, two blueprints were created, one inherited from parent class "ShooterHUD", while the other inherited from "NotificationWidget". A field "TXT" was then created and bound to the notification widget blueprint, so that any text parsed through to NotificationWidget class could be displayed on the blueprint widget.
+
+![](https://i.ibb.co/mh7qWcM/wefngog33.jpg)
+![](https://i.ibb.co/BnLskWJ/blueprint435.jpg)
+
+ShooterHUD was then modified to include the NotificationWidget class, which allowed it to use all the UFUNCTIONs within the class. This means that the Strings from the death messages within ShooterHUD were able to be parsed into the UFUNCTIONs within the NotificationWidget class after they were called. Which allowed for the notification blueprint to update text to show the name of the player engaging in toxic behaviour.
+![](https://i.ibb.co/7k7H3J6/2323534543.jpg)
+![](https://i.ibb.co/HGZ2FJY/notifications.jpg)
