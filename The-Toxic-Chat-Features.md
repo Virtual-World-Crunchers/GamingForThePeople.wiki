@@ -5,7 +5,7 @@ Using the Shooter Game, the prototype uses bots that the user will play with in 
 
 ## Mitigating the Toxic Messages
 ### Toxic Behaviour Notification
-
+The toxic behaviour notification system provides the users a way to identify if a message sent is detected as being "toxic". Currently, this feature will detect messages from other players that include certain words like "f*ck, sh*t" and more. This feature also provides the user with the option to mute the player if they deem their messages too toxic. The feature in general provides users with a immediate method of avoiding messages from people who are targeting users whilst playing. This in turn lets user focus more on their gameplay and enjoy the experience of player with other, without being affected by other playing who are obsessed with bringing other down with them. 
 
 ### Slow Chat Feature
 The Slow Chat Feature aims to discourage spamming of abusive messages to users. In our research, the spamming messages have been a common occurrence in toxic behaviour. What the slow chat feature does is that when it is enabled, a timer begins after the player sends a message. Once the timer begins, the ability to send another message will be disabled. The ability to send the next message will be re-enabled once the timer is finished. By using this timer, it gives users the chance to calm down and rethink what they are going to send. The same is also applied to the bots as well. When the Slow Chat feature is enabled, they will also have a timer that will prevent them from spamming toxic messages when their timer is running. Hence, this aims to reduce the occurrence of abusive comments, whether in anger or not, and hence give solo players the chance to focus more on the gameplay.
