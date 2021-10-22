@@ -1,10 +1,10 @@
 ## Background Research
-In the initial conceptualisation of the project, a lot of effort went into identifying the social issues that come with multiplayer games. Below are links to Journal Articles and Other Academic Sources we analysed and a summary of how that source helped us establish our domain and prototype ideas:
+In the initial conceptualisation of the project, a lot of effort went into identifying the social and mobile issues that come with multiplayer games. Below are links to Journal Articles and Other Academic Sources we analysed and a summary of how that source helped us establish our domain and prototype ideas:
 
-**1. https://dl-acm-org.ezproxy.library.uq.edu.au/doi/10.1145/2513002.2513007**
+**1. Achterbosch, L., Miller, C., & Vamplew, P. (2013). Ganking, corpse camping and ninja looting from the perception of the MMORPG community. Proceedings of The 9th Australasian Conference on Interactive Entertainment Matters of Life and Death - IE ’13. https://doi.org/10.1145/2513002.2513007**
 * People who engage in toxic gameplay behaviours such as griefing, camping, kill-stealing do not see these activities as toxic, while those who don’t engage in these behaviours do indeed see it as toxic. Perspective difference.
 
-**2. https://dl-acm-org.ezproxy.library.uq.edu.au/doi/10.5555/2755535.2755557**
+**2. Ah Reum Kang, Hana Kim, Jiyoung Woo, Juyong Park, and Huy Kang Kim. 2014. Altruism in games: helping others help themselves. In Proceedings of the 13th Annual Workshop on Network and Systems Support for Games (NetGames '14). IEEE Press, Article 18, 1–6. https://dl-acm-org.ezproxy.library.uq.edu.au/doi/10.5555/2755535.2755557**
 * Altruistic behaviours do occur in MMORPGs, and when it does occur, both the giver and receiver are satisfied with the game.
 
 **3. Shores, K. B., He, Y., Swanenburg, K. L., Kraut, R., & Riedl, J. (2014). The identification of deviance and its impact on retention in a multiplayer game. Proceedings of the 17th ACM Conference on Computer Supported Cooperative Work & Social Computing, 1356–1365. https://doi.org/10.1145/2531602.2531724**
