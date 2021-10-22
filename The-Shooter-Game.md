@@ -1,4 +1,4 @@
-The Shooter game is a premade FPS game made with Unreal Engine set in a futuristic-fantasy world. This example project is free to use.
+The Shooter game is a premade FPS game made with Unreal Engine set in a futuristic fictional world. This example project is free to use. You can get the asset from the Unreal Engine Marketplace [here](https://www.unrealengine.com/marketplace/en-US/item/fea72c38b29841e592f9ed2007a9d756?sessionInvalidated=true).
 
 ## How to Play
 ### Setup Match With Bots
