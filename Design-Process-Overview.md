@@ -65,6 +65,6 @@ The Project was allocated to each person evenly and everyone was great with help
 * Riley - Responsible for setting up testing sessions, conducting research, creation of poster promotional material and consistent updating of the GitHub wiki.
 * Alison – Took Charge of the Chat Box System within our game asset and creating the slow mode within the chat, as well as conducting initial research, design guidelines, github creation and team documentation.
 * Emily – Searched for Initial Research in the form of interviews, areas of social and mobile technology research, took charge of testing plan and testing sessions, helped with stand-up scripts, design process overview on github and brochures for promotional purposes. 
-* Abraham – Researched journal articles, wireframes, mood board design and analysis, stand up presentations, oral pitch and promotional video
+* Abraham – Researched journal articles, conducted stakeholder interviews, wireframes, mood board design and analysis, stand up presentations, oral pitch and promotional video
 * Jiarui – Testing sessions, readme.md documentation on github, initial interviews for concept research
 * Ethan – Design Requirements, Wireframes, Game Design and development, prototype creation within Unreal Engine, Kickstarted Video
