@@ -74,11 +74,8 @@ In the initial conceptualisation of the project, a lot of effort went into ident
 * The Xbox 360, PS2/3, and Wii all require users to sign off on Terms of Service agreements regarding the use of profanity and hate speech in live gameplay, these regulations are enforced through a system of victim-reported “tickets” that are acted upon well after the fact, if at all. (League of Legends has a system that invites users to act as moderators of player disputes around inappropriate speech and behavior.)
 * Many gamers often define racism and sexism very differently than non-gamers do, distinguishing between “trash talk” and “real racism.” Many gamers who use sexist or racist language do not see themselves or their peers as racist.
 
-
-## Refined Research
-From the feedback received from the initial research, we decided to be more specific in the issue we were targeting in order to have a clear direction for prototyping.
-
-## Interview Questions
+## Interview Research
+### Questions
 1. Have you ever experienced a toxic environment while gaming online? Were you the victim or the aggressor in this situation?
 1. What has caused you to attack other players in games?
 1. How do you feel when you are attacked by other players online? What reasoning do they give for attacking you?
@@ -89,3 +86,13 @@ From the feedback received from the initial research, we decided to be more spec
 1. How would you define toxicity yourself? For example, getting angry and swearing at your teammates for bad play while insulting teammates on a personal level maybe two different things. Do you believe the definition of toxicity can change based on people’s personal beliefs?
 1. At what stage of a game do you typically find toxicity the highest?
 1. What do you think of the existing systems in place to manage toxic and bad behaviour? Are they useful? Do you actively use these systems?
+
+### Interview Results
+Eleven interviews were carried out to educate us on the thoughts from current gamers in online communities. The results to these interviews can be found here: https://docs.google.com/document/d/1Ph6-pb9uVc_QSADMnWyLD9PSRX_voRBZlXZxfLkDdfg/edit?usp=sharing 
+
+## Brainstorming Session
+After conducting research interviews and resourcing journal articles, the team had a brainstorming session where we came up with ideas to help us with our search for a solution to our domain. Firstly, we wanted to refine our target audience and problem space before starting our design process. There were many categories of abusive behaviour we could design for but settled on hate speech and spamming within a chat box. We deemed this was the most common way gamers communicated while in multiplayer games. Next, we decided to focus more on single player multiplayer online games to incorporate our solution. Since today's generation of gamers involves a high percentage of players who are sarcastic and satirical amongst their friends, we wanted to focus more on people who are playing amongst strangers as the toxic behaviour within in this environment is more likely to be taken negatively.
+This led us to start thinking of possible solutions. Our main topic revolved around preventing spam messages by implementing some kind of slow chat system. 
+
+
+
