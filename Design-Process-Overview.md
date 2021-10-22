@@ -59,7 +59,7 @@ In summary:
 ![](https://raw.githubusercontent.com/Virtual-World-Crunchers/GamingForThePeople/main/VWC-Project/Prototype1/Prototype.jpg)
 
 ### Testing of First Prototype
-We found a gaming asset online that helped us simulate an online shooting game that can be used to test our slow chat mode and toxic chat notifications. Please click on this link to be taken to the Testing Page which discusses the Testing Plan, Results, Questionnaire and SUS evaluations: [Testing Session](https://github.com/Virtual-World-Crunchers/GamingForThePeople/wiki/Testing)
+We found a gaming asset online that helped us simulate an online shooting game that can be used to test our slow chat mode and toxic chat notifications. Please click on this link to be taken to the Testing Page which discusses the Testing Plan, Results, Questionnaire and SUS evaluations: [Testing Session](https://github.com/Virtual-World-Crunchers/GamingForThePeople/wiki/Testing-Session)
 
 ## Project Allocation
 The Project was allocated to each person evenly and everyone was great with helping others out. We used a Gantt Chart that had a list of specific tasks to be completed weekly up until the due date. The weekly due dates helped the group stay ahead of the workload and complete the prototype to the best ability. Each group member was assigned:
