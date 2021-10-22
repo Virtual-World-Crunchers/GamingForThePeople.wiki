@@ -88,7 +88,7 @@ In the initial conceptualisation of the project, a lot of effort went into ident
 1. What do you think of the existing systems in place to manage toxic and bad behaviour? Are they useful? Do you actively use these systems?
 
 ### Interview Results
-Eleven interviews were carried out to educate us on the thoughts from current gamers in online communities. The results to these interviews can be found here: https://docs.google.com/document/d/1Ph6-pb9uVc_QSADMnWyLD9PSRX_voRBZlXZxfLkDdfg/edit?usp=sharing 
+Eleven interviews were carried out to educate us on the thoughts from current gamers in online communities. The results to these interviews can be found here: [Interview Results](https://docs.google.com/document/d/1Ph6-pb9uVc_QSADMnWyLD9PSRX_voRBZlXZxfLkDdfg/edit?usp=sharing )
 
 ## Brainstorming Session
 After conducting research interviews and resourcing journal articles, the team had a brainstorming session where we came up with ideas to help us with our search for a solution to our domain. Firstly, we wanted to refine our target audience and problem space before starting our design process. There were many categories of abusive behaviour we could design for but settled on hate speech and spamming within a chat box. We deemed this was the most common way gamers communicated while in multiplayer games. Next, we decided to focus more on single player multiplayer online games to incorporate our solution. Since today's generation of gamers involves a high percentage of players who are sarcastic and satirical amongst their friends, we wanted to focus more on people who are playing amongst strangers as the toxic behaviour within in this environment is more likely to be taken negatively.
